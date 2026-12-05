@@ -157,6 +157,7 @@ td {
 .survey {
     text-align: center;
     color: #403131e9;
+    padding-top: 30px;
 }
 
 .form {
@@ -228,6 +229,7 @@ button {
 
 .form-button {
     text-align: center;
+    padding-bottom: 30px;
 }
 
 .link-container {
